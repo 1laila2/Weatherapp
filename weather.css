@@ -1,0 +1,65 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #eaeaea;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.weather-app {
+    width: 320px;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    color: white;
+    background: linear-gradient(to bottom, #4facfe, #00f2fe);
+}
+
+.search {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 20px;
+}
+
+.search input {
+    flex: 1;
+    padding: 8px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+
+.search button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: white;
+    color: #4facfe;
+    font-size: 16px;
+}
+
+#result img {
+    width: 90px;
+    margin: 10px 0;
+}
+
+.info {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+.box {
+    width: 45%;
+    padding: 10px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.25);
+}
+
+.sun-icon {
+    font-size: 80px;
+    color: #FFD700;
+    margin: 10px 0;
+}
